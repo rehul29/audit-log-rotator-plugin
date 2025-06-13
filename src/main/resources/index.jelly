@@ -1,0 +1,4 @@
+<?jelly escape-by-default='true'?>
+<div>
+    Audit Log Rotator plugin enables user to rotate any provided logfile and upload the rotated file to S3 bucket.    
+</div>
